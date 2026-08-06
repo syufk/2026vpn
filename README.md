@@ -57,6 +57,7 @@
 - Google 搜索和海外资料站点
 
 对 AI 用户来说，网络最怕的不是慢一点，而是对话中途断线、网页反复验证、接口请求失败。白菜云适合作为日常 AI 工具网络环境，减少频繁切换节点和反复重连的麻烦。
+<img width="310" height="568" alt="image" src="https://github.com/user-attachments/assets/822660d5-23d2-47af-903a-2489f3c70f70" />
 
 ### 3. 适合程序员和技术用户
 
